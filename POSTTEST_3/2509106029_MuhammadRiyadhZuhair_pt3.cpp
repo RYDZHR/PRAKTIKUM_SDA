@@ -98,3 +98,7 @@ void namalinier(){
 int main(){
 
 }
+
+
+
+// SCREW YOU. ASSHOLE
